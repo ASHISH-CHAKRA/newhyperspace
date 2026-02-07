@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Segoe UI, sans-serif;
+}
+
+body {
+  background: #f0f4f8;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  padding: 15px 25px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login {
+  background: rgba(255,255,255,0.3);
+  color: white;
+}
+
+.signup {
+  background: #1e3a8a;
+  color: white;
+}
+
+/* Layout */
+main {
+  display: flex;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #e0f2fe;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #1e40af;
+  font-weight: 500;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  margin-left: 20px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+  font-size: 14px;
+  vertical-align: top;
+}
+
+th {
+  background: #dbeafe;
+}
+
+/* Images */
+.problem-img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Action Column */
+th:last-child,
+td:last-child {
+  width: 180px;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Buttons */
+.btn-progress {
+  width: 140px;
+  background: #2563eb;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-progress:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+.finish-btn {
+  width: 100px;
+  background: #22c55e;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.finish-btn:disabled {
+  background: #86efac;
+  cursor: not-allowed;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  text-align: center;
+  padding: 15px;
+  background: white;
+}
